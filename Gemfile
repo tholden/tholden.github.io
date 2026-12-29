@@ -10,7 +10,7 @@ group :jekyll_plugins do
   gem 'jekyll-gist', '~> 1.5'
   gem 'jekyll-feed', '~> 0.17.0'
   gem 'jemoji', '~> 0.13.0'
-  gem "faraday", '~> 2.9', '>= 2.9.2'
+  gem "faraday", '~> 2.14'
   gem 'faraday-retry', '~> 2.2', '>= 2.2.1'
 end
 
