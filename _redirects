@@ -1,0 +1,9 @@
+# Short URLs (Cloudflare Pages _redirects: [source] [destination] [status])
+# List both /s/<id> and /s/<id>/ because Cloudflare Pages matches static paths literally.
+# Use 301 for permanent targets, or 302 (default) for targets you might change later.
+
+/s/1  https://github.com/tholden/tholden.github.io/commit/6584c4a4cf4d18aecc5294761ac5562439b1a3f3 301
+/s/1/ https://github.com/tholden/tholden.github.io/commit/6584c4a4cf4d18aecc5294761ac5562439b1a3f3 301
+
+/s/2  https://github.com/tholden/tholden.github.io/commit/90aae913ac78f14ee18bd92fcedb34524121deaa 301
+/s/2/ https://github.com/tholden/tholden.github.io/commit/90aae913ac78f14ee18bd92fcedb34524121deaa 301
